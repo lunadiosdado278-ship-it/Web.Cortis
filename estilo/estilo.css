@@ -1,0 +1,116 @@
+body{
+    background-color: #F8EDE3;
+    color: #896C6C;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-style: normal;
+    margin: 0px;
+    
+    
+}
+
+h1{
+    text-align: center;
+}
+p{
+    font-size: 20px;
+    font-weight: bold;
+    font-style: normal;
+    font-family: "Prompt", sans-serif;
+
+
+}
+h2{
+    text-align: center;
+    font-family: "Prompt", sans-serif;
+    font-style: normal;
+}
+.miembros {
+    background-color: #C5705D;    
+    width: 300px;
+    color: rgb(223, 211, 195);
+    font-family: "Prompt", sans-serif;
+    margin-left: 15px;
+    padding: 15px;
+    font-size: 15px;
+    font-style: normal;
+    margin: 10px;
+    border-radius: 15px;
+   
+
+  
+}
+
+.botonver{
+    background-color: rgb(224, 208, 197);
+    width: 80px;
+    height: 40px;
+    border-radius: 15px;
+    color: #55403c;
+    border-color: #55403c;
+}
+
+header{
+    padding: 5px 0px 0px 0px;
+    position: sticky;
+    top: 0;
+    background-color: #F8EDE3;
+}
+.contenedorCanciones{ 
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    
+   
+        
+}
+
+.contenedorUbicacion{ 
+    display: flex;
+    justify-content: space-around;
+}
+
+.divinfoUbicacion{
+    width: 400px;
+ }
+
+.Navegación{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+.link{
+    background-color: #896C6C;
+    color: #F8EDE3;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+footer{
+    background-color: #896C6C;
+    color: #F8EDE3;
+    margin: 0px ;
+    
+
+
+
+
+}
+
+@media(max-width: 768px){
+    .contenedorCanciones{
+        flex-wrap: wrap; 
+    
+    }
+}
+
+@media(max-width: 567px){
+    .contenedorUbicacion{ 
+    flex-wrap: wrap; 
+
+}
+ }
+
+    
+     
